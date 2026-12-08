@@ -15,8 +15,8 @@ def modulus(a, b):
     return a % b
 
 # Function calls
-Print("#"*30)
-Print("*"*30)
+Print("#"*40)
+Print("*"*40)
 print("Addition:", addition(30, 10))
 print("Subtraction:", subtraction(10, 10))
 print("Multiplication:", multiplication(20, 10))
